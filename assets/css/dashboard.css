@@ -1,0 +1,31 @@
+/* assets/css/dashboard.css
+ * Dashboard layouts for customer, worker, and admin areas.
+ */
+
+.dashboard-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.01);
+    background: white;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    color: #64748b;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    margin-bottom: 0.25rem;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+.sidebar-link:hover,
+.sidebar-link.active {
+    background-color: #eff6ff;
+    color: #2563eb;
+}
+.sidebar-link i {
+    width: 24px;
+    font-size: 1.1rem;
+}

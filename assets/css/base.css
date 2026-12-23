@@ -1,0 +1,89 @@
+/* assets/css/base.css
+ * Global typography, body, brand colors, and base buttons.
+ */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+main {
+    flex: 1;
+}
+
+/* Brand utilities */
+.text-brand { color: #2563eb; }
+.bg-brand { background-color: #2563eb; }
+
+/* Brand buttons */
+.btn-brand {
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+.btn-brand:after {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255,255,255,0.25), transparent);
+    transform: rotate(45deg) translate(-100%, 0);
+    transition: all 0.6s ease;
+}
+.btn-brand:hover:after {
+    transform: rotate(45deg) translate(100%, 0);
+}
+.btn-brand:hover {
+    background-color: #1d4ed8;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+}
+.btn-brand:active {
+    transform: translateY(0);
+}
+.btn-brand-outline {
+    border: 2px solid #2563eb;
+    color: #2563eb;
+    font-weight: 600;
+    padding: 0.5rem 1.4rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s;
+    background: transparent;
+}
+.btn-brand-outline:hover {
+    background-color: #2563eb;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.25);
+}
+
+/* App view system */
+.app-view { display: none; }
+.app-view.active { display: block; }
+
+/* Toast container */
+.toast-container { z-index: 1100; }
+
+/* Brand logo */
+.brand-logo-img {
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 12px rgba(37, 99, 235, 0.22));
+}
+
+/* Fluid container expansion */
+@media (min-width: 1600px) {
+    .container { max-width: 1440px; }
+}
